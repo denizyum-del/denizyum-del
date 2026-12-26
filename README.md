@@ -4,6 +4,8 @@
 
 I run AXELVIQ independently in Prague, Czechia. I test how developers find APIs, check domain configurations and follow integration guides.
 
+[Website](https://axelviq.com/) · [Reproduce the x402 response check](https://github.com/denizyum-del/denizyum-del/blob/main/api-check-2026-12-26.md)
+
 **[Technical report](https://github.com/denizyum-del/denizyum-del/blob/main/AXELVIQ_Review.pdf) · [Contact](mailto:contact@axelviq.com)**
 
 ## Can developers find a registered API?
