@@ -8,6 +8,12 @@ I run AXELVIQ independently in Prague, Czechia. I test how developers find APIs,
 
 **[Technical report](https://github.com/denizyum-del/denizyum-del/blob/main/AXELVIQ_Review.pdf) · [Contact](mailto:contact@axelviq.com)**
 
+## AXELVIQ Research
+
+[Infra Evidence](https://github.com/denizyum-del/infra-evidence) · 65 public cases with offline Python scoring. A 15-case follow-up asks for exact numerical bounds as well as a verdict. In one run, checking only the verdict missed an incorrect DNS expiry range.
+
+[Review the cases](https://github.com/denizyum-del/infra-evidence/blob/main/cases.txt) · [Reproduce the scores](https://github.com/denizyum-del/infra-evidence#bounds-15)
+
 ## Can developers find a registered API?
 
 On 30 November 2026 I [reported a discovery issue](https://github.com/Merit-Systems/agentcash-skills/issues/56) with AXELVIQ’s domain lookup endpoint. Three checks gave different answers.
